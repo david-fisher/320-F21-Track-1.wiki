@@ -2,7 +2,7 @@ Maxwell Matthes (mmatthes98): Team Leader
 
 Muhammad Shah: Secretary
 
-Varsha Jawahar: Customer Liaison
+Varsha Jawahar (vjawahar): Customer Liaison
 
 Haijie Qin: Integration Liaison
 
