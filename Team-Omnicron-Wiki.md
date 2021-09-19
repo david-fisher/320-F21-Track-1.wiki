@@ -1,6 +1,6 @@
 Maxwell Matthes (mmatthes98): Team Leader
 
-Muhammad Shah: Secretary
+Muhammad Shah (muhammadshah27) : Secretary 
 
 Varsha Jawahar (vjawahar): Customer Liaison
 
