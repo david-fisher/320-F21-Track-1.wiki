@@ -4,7 +4,7 @@ Muhammad Shah (muhammadshah27) : Secretary
 
 Varsha Jawahar (vjawahar): Customer Liaison
 
-Haijie Qin: Integration Liaison
+Haijie Qin (ygbull): Integration Liaison
 
 Hannah Wu: General Use
 
