@@ -1,0 +1,7 @@
+# Team Fisher's Fish
+## Team Members:
+* **Project Manager**: Tara Yadav
+* **Team Leader**: Nathaniel Grebelsky
+* **Secretaries**: Kelly Sun and Vinisha Dhuleshia (Github: vinishadhuleshia)
+* **Customer Liason**: Gabrielle Albrecht
+* **Integration Liason**: Spencer Stevens
