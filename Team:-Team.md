@@ -1,3 +1,5 @@
+Jefferson Esteves (jenozin): Project Manager
+
 Jayesh Ramana (): Team Leader
 
 Chang Zeng (SiegAndy): Secretary
