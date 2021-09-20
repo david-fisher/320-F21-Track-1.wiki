@@ -3,5 +3,5 @@
 * **Project Manager**: Tara Yadav
 * **Team Leader**: Nathaniel Grebelsky
 * **Secretaries**: Kelly Sun and Vinisha Dhuleshia (Github: ksun154, vinishadhuleshia)
-* **Customer Liason**: Gabrielle Albrecht
+* **Customer Liason**: Gabrielle Albrecht (Github: kimikohi)
 * **Integration Liason**: Spencer Stevens
