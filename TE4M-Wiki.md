@@ -10,4 +10,4 @@ Secretary: Junhao Deng (ID: JunhaoDeng)
 
 Customer Liason: Albert Zhao (ID: userazhao)
 
-Undefied: Naman Ranawat (ID: naman159) and Simon Nathans (ID: imnnos)
+Undefined: Naman Ranawat (ID: naman159) and Simon Nathans (ID: imnnos)
