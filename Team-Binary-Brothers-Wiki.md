@@ -1,4 +1,4 @@
-* Kevin Luo - Project Manager
+* Kevin Luo - Project Manager - GitHub: kevinluo-hub
 * Joshua Krupp - Team Lead - GitHub:
 * Zizheng "Joe" Huang - Integration Liaison - GitHub: joehuang1234
 * Joseph Black - Secretary - GitHub:
