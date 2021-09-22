@@ -6,4 +6,4 @@ Chang Zeng (SiegAndy): Secretary
 
 Mehul Ramaswami (Mehul1107): Customer Liaison
 
-Sabrina Liang (sasana-Uwe): Integration Liaison
+Sabrina Liang (sasana-uwu): Integration Liaison
