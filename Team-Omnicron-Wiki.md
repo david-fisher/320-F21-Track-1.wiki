@@ -1,3 +1,5 @@
+Jacob Recoulle: Project Manager
+
 Maxwell Matthes (mmatthes98): Team Leader
 
 Muhammad Shah (muhammadshah27) : Secretary 
