@@ -1,3 +1,6 @@
+Team Omnicron: Responsible for Gameplay UI
+
+Team Members:
 Jacob Recoulle: Project Manager
 
 Maxwell Matthes (mmatthes98): Team Leader
