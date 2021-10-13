@@ -241,7 +241,7 @@ Simon wants to play a board game made by Marius. He opens the application, and i
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/startGame.png)
 
 #### Example of the List of Possible Board Games
-![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/savedGameSelection.png)
+![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/playSavedGame.png)
 
 #### Example of the Mode Selection Menu
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/gameSelection.png)
