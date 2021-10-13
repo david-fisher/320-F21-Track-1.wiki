@@ -1,6 +1,4 @@
-# Proposal Document
-
-### Requirements, User Stories, and Acceptance Tests
+# Requirements, User Stories, and Acceptance Tests
 
 ### Non-Functional Requirements
 
