@@ -20,9 +20,8 @@ User: Game Developer (Marius)
 
 Marius opens the application by selecting to run it in the JVM on his local machine. Upon selecting to run the application, it loads and Marius is taken directly to a menu. This does not require him to login, or to be connected to the internet. In the menu, he is shown two options: &#39;Play&#39;, and &#39;Edit&#39;.
 
+#### Example of Application Main Menu
 ![](https://raw.githubusercontent.com/david-fisher/320-F21-Track-1/main/docs/img/mainMenu.png)
-
-**Example of Application Main Menu**
 
 **User Story 2:**  **Marius, the game developer, selects what to open in the Game Editor** 
 
