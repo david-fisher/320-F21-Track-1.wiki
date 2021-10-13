@@ -39,23 +39,18 @@ User Story 2.3: Marius, the game developer chooses to edit a previously created/
 
 Marius selects the &quot;From Existing&quot; button, and is brought to a page where he can scroll through all of the user created games that have been previously saved to the system. He clicks on the game he wants to open in the editor and the interface changes to the editor GUI.
 
+#### Example of Menu to Open Editor
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/chooseGameTypeToEdit.png)
 
-**Example of Menu to Open Editor**
-
+#### Example of Menu to Choose Existing Game to Open in Editor (Similar for Opening a Template)
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/openSavedGame.png)
-
-**Example of Menu to Choose Existing Game to Open in Editor**
-
-**(Similar for Opening a Template)**
 
 **User Story 3: Marius, the**  **game developer, explores the game editor** 
 
 After Marius, the game developer, has selected what he wanted to open in the editor, the application changes the display to that of the Game Editor GUI. This is a &#39;panel based&#39; graphical board game editor. Marius can see a panel to the left with a variety of game board tile shapes. Most of the center of the screen is occupied by the game board itself. Marius can drag shapes from the left side panel onto the board to create the board he wants. At the top of the interface is another panel with some other options that open different menus over top of the center display that displays the game board by default. The options function like &#39;tabs&#39; and include a button to switch to the rule editor, the board editor, the RNG menu and the save game menu.
 
+#### Example of the Editor UI with Board Editor Selected
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/boardEditor.png)
-
-**Example of the Editor UI with Board Editor Selected**
 
 **User Story 4:**  **Marius, the game developer, modifies the board game design** 
 
@@ -99,11 +94,12 @@ Marius, the game developer, double clicks a shape that is on the board canvas, s
 
 Marius now wishes to change the mechanics of his game&#39;s random number generator (RNG) system. He selects the tab in the upper editor menu. This opens the RNG menu over the &#39;center&#39; and &#39;left panel&#39; portions of the UI. This UI has three options. The top one is a blank field. Marius clicks this field and a drop down appears with the choices spinner and dice in it. Marius selects dice and looks to the next option. The next option is an integer input field labeled quantity. Marius chooses 2 for the quantity. He now has two dice as his RNG. Finally, he looks at the last option which is a pair of signed integer input fields labeled range. Marius inputs 1 into the first field and 6 into the second field. He has now created a random number generator for his game that rolls two dice with sides 1 through 6 on each.
 
+#### Example of UI with RNG Editor Open
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/rngEditor.png)
 
-**Example of UI with RNG Editor Open**
 
- **User Story 7: Marius, the game developer adds game rules** 
+
+**User Story 7: Marius, the game developer adds game rules** 
 
 Marius, the game developer, is in the Game Editor GUI. He then presses a button that says &quot;Edit Game Rules,&quot; which opens the rule-editing interface. In the interface, Marius presses the &quot;Add Rule&quot; button which opens a menu with an array of options.
 
@@ -127,15 +123,13 @@ User Story 7.4: Movement Rule
 
 Marius, the game developer, selects &quot;Movement Rule&quot; and the screen transitions to the &quot;Movement Rule Editor&quot; GUI. He sees a panel that covers 1/5th of the screen from the left side consisting of a checkbox titled &quot;Allow multiple players on the same tile&quot; and a button labeled &quot;Save&quot; below it. The right side has the board designed previously which now has directed edges pointing to and from each tile indicating the tiles that can be moved to from any tile on the board and a button below the board labelled &quot;Add transition&quot;. Marius clicks on a double directed edge at the center of the board and sees 2 floating buttons in the bottom-center of the screen labelled &quot;Change Transition&quot; and &quot;Delete Transition&quot;. He clicks on the &quot;Switch Directions&quot; button and the edge now points in just 1 direction. He clicks the &quot;Change Transition&quot; button again to see that the edge now points in the opposite direction. He clicks the &quot;Change Transition&quot; button one last time to see that the edge becomes double directed again (the beginning state of the edge). He then clicks the &quot;Delete Transition&quot; button and the chosen edge vanishes. Then he clicks the &#39;Save&#39; button and is brought back to the &quot;Edit Game Rules&quot; interface.
 
+#### Example of Editor UI with Rule Editor Selected (UIs Below Will be Displayed in the Center Panel&#39;)
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/ruleEditorMenu.png)
 
-**Example of Editor UI with Rule Editor Selected (UIs Below Will be Displayed in the Center Panel&#39;)**
-
+#### The Edge Transitions Between Two Tiles When &quot;Change Transition&quot; is Selected After Selecting an Edge
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/movementRule1.png)
 
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/movementRule2.png)
-
-**The Edge Transitions Between Two Tiles When &quot;Change Transition&quot; is Selected After Selecting an Edge**
 
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/movementRule3.png)
 
@@ -191,13 +185,13 @@ Acceptance Test 4.5: Professor Fisher deletes a shape on the board canvas
 
 Professor Fisher selects the same square that he previously placed on the board and deletes it by pressing the Backspace or Delete key.
 
-**Acceptance Test 5:**  **Profesor Fisher defines each shape in the board game design** 
+**Acceptance Test 5:**  **Professor Fisher defines each shape in the board game design** 
 
 Each shape in the board game is designed with either a background color or an image and some text.
 
 Acceptance Test 5.1: Professor Fisher changes a shape&#39;s color
 
-Professor Fisher selects a tile that is already on the board and then clicks the small color wheel displayed next to it. This opens a color picker. Professor Fisher drags the color picker pin around the color picker before finally releasing his mouse button while the picker is over the color #0000ff. The square remains this color after the color picker closes when Profesor Fisher clicks on the board in an empty space.
+Professor Fisher selects a tile that is already on the board and then clicks the small color wheel displayed next to it. This opens a color picker. Professor Fisher drags the color picker pin around the color picker before finally releasing his mouse button while the picker is over the color #0000ff. The square remains this color after the color picker closes when Professor Fisher clicks on the board in an empty space.
 
 Acceptance Test 5.2: Professor Fisher changes a shape&#39;s background image
 
@@ -207,11 +201,11 @@ Acceptance Test 5.3: Professor Fisher adds text to a shape
 
 Professor Fisher double clicks a square tile that is already on the currently open board. He then selects the text box inside the square tile and types the word &quot;Jail&quot;. He presses enter and the text field closes. The square tile now displays the text &quot;Jail&quot;.
 
-**Acceptance Test 6: Profesor Fisher changes the RNG mechanics**
+**Acceptance Test 6: Professor Fisher changes the RNG mechanics**
 
-Profesor Fisher now wishes to change the mechanics of his game&#39;s random number generator (RNG) system. He selects the tab in the upper editor menu labeled &#39;RNG&#39;. This opens the RNG menu over the &#39;center&#39; and &#39;left panel&#39; portions of the UI. This UI has three options. The top one is a blank field. Profesor Fisher clicks this field and a drop down appears with the choices spinner and dice in it. Profesor Fisher selects &#39;dice&#39; and looks to the next option. The next option is an integer input field labeled quantity. Professor Fisher enters &#39;2&#39; for the quantity. He now has two dice as his RNG. Finally, he looks at the last option which is a pair of signed integer input fields labeled range. Professor Fisher inputs &#39;1&#39; into the first field and &#39;6&#39; into the second field. He has now created a random number generator for his game that rolls two dice with sides 1 through 6 on each.
+Professor Fisher now wishes to change the mechanics of his game&#39;s random number generator (RNG) system. He selects the tab in the upper editor menu labeled &#39;RNG&#39;. This opens the RNG menu over the &#39;center&#39; and &#39;left panel&#39; portions of the UI. This UI has three options. The top one is a blank field. Professor Fisher clicks this field and a drop down appears with the choices spinner and dice in it. Profesor Fisher selects &#39;dice&#39; and looks to the next option. The next option is an integer input field labeled quantity. Professor Fisher enters &#39;2&#39; for the quantity. He now has two dice as his RNG. Finally, he looks at the last option which is a pair of signed integer input fields labeled range. Professor Fisher inputs &#39;1&#39; into the first field and &#39;6&#39; into the second field. He has now created a random number generator for his game that rolls two dice with sides 1 through 6 on each.
 
-**Acceptance Test 7: Profesor Fisher adds game rules**
+**Acceptance Test 7: Professor Fisher adds game rules**
 
 Professor Fisher is in the Game Editor GUI. He then presses a button that says &quot;Edit Game Rules,&quot; which opens the rule-editing interface. In the interface, Professor Fisher, the game developer, presses the &quot;Add Rule&quot; button which opens a menu with an array of options.
 
@@ -229,7 +223,7 @@ Professor Fisher chooses &quot;Turn Rule&quot; and sees an empty list for action
 
 Acceptance Test 7.4: Movement Rule
 
-Profesor Fisher selects &quot;Movement Rule&quot; and the screen transitions to the &quot;Movement Rule Editor&quot; GUI. He sees a panel that covers 1/5th of the screen from the left side consisting of a checkbox titled &quot;Allow multiple players on the same tile&quot; and a button labeled &quot;Save&quot; below it. The right side has the board designed previously which now has directed edges pointing to and from each tile indicating the tiles that can be moved to from any tile on the board and a button below the board labelled &quot;Add transition&quot;. Profesor Fisher clicks on a double directed edge at the center of the board and sees 2 floating buttons in the bottom-center of the screen labelled &quot;Change Transition&quot; and &quot;Delete Transition&quot;. He clicks on the &quot;Switch Directions&quot; button and the edge now points in just 1 direction. He clicks the &quot;Change Transition&quot; button again to see that the edge now points in the opposite direction. He clicks the &quot;Change Transition&quot; button one last time to see that the edge becomes double directed again (the beginning state of the edge). He then clicks the &quot;Delete Transition&quot; button and the chosen edge vanishes. Then he clicks the &#39;Save&#39; button and is brought back to the &quot;Edit Game Rules&quot; interface.
+Professor Fisher selects &quot;Movement Rule&quot; and the screen transitions to the &quot;Movement Rule Editor&quot; GUI. He sees a panel that covers 1/5th of the screen from the left side consisting of a checkbox titled &quot;Allow multiple players on the same tile&quot; and a button labeled &quot;Save&quot; below it. The right side has the board designed previously which now has directed edges pointing to and from each tile indicating the tiles that can be moved to from any tile on the board and a button below the board labelled &quot;Add transition&quot;. Professor Fisher clicks on a double directed edge at the center of the board and sees 2 floating buttons in the bottom-center of the screen labelled &quot;Change Transition&quot; and &quot;Delete Transition&quot;. He clicks on the &quot;Switch Directions&quot; button and the edge now points in just 1 direction. He clicks the &quot;Change Transition&quot; button again to see that the edge now points in the opposite direction. He clicks the &quot;Change Transition&quot; button one last time to see that the edge becomes double directed again (the beginning state of the edge). He then clicks the &quot;Delete Transition&quot; button and the chosen edge vanishes. Then he clicks the &#39;Save&#39; button and is brought back to the &quot;Edit Game Rules&quot; interface.
 
  **Acceptance Test 8: Professor Fisher saves his game and exits the editor GUI** 
 
@@ -243,17 +237,14 @@ User: Game Player (Simon, and his friend Garfunkel)
 
 Simon wants to play a board game made by Marius. He opens the application, and is taken to a main menu. In the menu he selects the option to play a new game. He is prompted with a list of the games he can play. Simon chooses the saved game created by Marius. He then selects that board game. A menu appears with two options: play against the computer, or play against another player. Additionally, there is a toggleable option to play with tutorial mode. Simon chooses to play against the computer, and forgoes tutorial mode. Simon moves first, and is allowed to roll the dice and draw a card. He moves his piece based on the number on the dice. At the end of the turn, the UI displays a message letting Simon know it is the AI&#39;s turn. The AI moves and at the end of the AI&#39;s move the UI displays a message alerting Simon that it is his turn again. Simon plays to the best of his ability but unfortunately loses to the AI. He quits the game.
 
+#### Example of the Main Play Menu GUI
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/startGame.png)
 
-**Example of the Main Play Menu GUI**
-
+#### Example of the List of Possible Board Games
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/savedGameSelection.png)
 
-**Example of the List of Possible Board Games**
-
+#### Example of the Mode Selection Menu
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/gameSelection.png)
-
-**Example of the Mode Selection Menu**
 
 **User Story 10:**  **Playing a game versus another player** 
 
@@ -263,25 +254,24 @@ Simon and Garfunkel want to play a 1v1 board game. Simon opens the application a
 
 Simon has to go to the career fair, while he is playing this board game. So, he saves the game by selecting the Saved Games menu and save button, and then he drives his car to the career fair. After he goes back home, he wants to continue to play the board game. He opens the application and selects the Saved Games button from the menu. In Saved Games menu, there will be a list of games being saved. Simon can select the games he saved before to continue last round. After selecting his game, there are two options: Playing a game versus AI and Playing a game versus another player. Because only Simon is at home, he chooses the Playing a game versus AI option and continues the last round.
 
+#### Example of the Saved Games Menu
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/savedGameSelection.png)
-
-**Example of the Saved Games Menu**
 
 **User Story 12:**  **Playing with tutorial mode** 
 
 Simon decides he needs help in order to win more games. He starts a new game against the computer, but this time he enables tutorial mode by toggling the radio button next to &quot;tutorial mode&quot;. On the screen, whenever it is his turn he can see all the possible moves he can make, as well as their point value. Simon tries his best to make the optimal moves, but still loses to the computer.
 
+#### Example of the Appearance of Tutorial Mode
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/tutorialMode.png)
 
-**Example of the Appearance of Tutorial Mode**
+
 
 **User Story 13:**  **Interacting with in game menu** 
 
 While playing Marius&#39;s game, Simon is allowed to roll a dice and draw a card. In the in-game menu for Marius&#39;s game, Simon selects the &quot;Roll Dice&quot; button, and a dice is automatically rolled for Simon, generating a random number. In the same menu, Simon selects the &quot;Draw Card&quot; button, and a random card is chosen from the deck and given to Simon.
 
+#### Example of an In-Game Menu
 ![](https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/inGameMenu.png)
-
-**Example of an In-Game Menu**
 
 ### Board Game Player Acceptance Tests
 
