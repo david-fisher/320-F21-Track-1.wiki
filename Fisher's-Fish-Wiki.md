@@ -11,7 +11,7 @@
 
 ## User Stories
 
-**Token User Story**
+**Token User Stories**
 
 
 User Story: Choosing the cards
