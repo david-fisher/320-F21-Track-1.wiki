@@ -14,6 +14,25 @@
 **Token User Story**
 
 
+User Story: Choosing the cards
+Mr. Smith also wants to include cards in his game, so he clicks on the “Cards” tab in the game editor. He can add a new deck of cards, and input how many cards will be in the deck, or create new cards one by one. He can determine the function for each card, and change its quantity, as well as rename the decks and cards.
+
+User Story: Choosing Game Tokens
+Mr. Smith wants his game to have some tokens, so he clicks on the “Tokens” tab. He can add preset tokens. 
+
+User Story: Editing Existing Token
+After designing his game, Mr. Smith decides he doesn’t like one of his movement pieces, so he wants to edit it. He navigates to the “Movement Pieces” tab and finds the piece that he wants to edit. He makes his changes and saves his changes.
+
+User Story: Deleting a token
+Mr. Smith decides he no longer wants one of the tokens he made. He navigates to the token tab and selects the token that he wants to delete and clicks the delete button. 
+
+User Story: Creating New Custom Token
+Mr. Smith wants to create his own customized tokens. He wants to be able to create a random one with a name, an image, a color, and a type of his choice. In addition, he wants to choose how many of them a player gets. 
+
+User Story: Saving a token 
+For any type of token that Mr.Smith creates, he wants to save the preset or custom token, and know he has saved it. 
+
+
 ***
 
 User stories from Te4m
