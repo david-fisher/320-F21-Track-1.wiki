@@ -93,4 +93,4 @@ https://github.com/david-fisher/320-F21-Track-1/raw/main/docs/img/movementRule3.
 Marius is currently looking at the board editor, and has just decided that he is ready to stop working on his game for now. He now wants to save the work that he did. Marius selects the 'Game Options' button from the top tab panel. This opens a new UI display that shows a list of options and settings in the center panel display. Marius clicks on the button in the center panel display labeled 'Save Game'. The system saves the entirety of the game into persistence storage. Marius now decides that he wants to leave the editor, so he clicks the button labeled 'Quit'. The editor GUI closes and Marius now sees the main menu GUI displayed with the options 'Play' and 'Edit'.
 
 
-
+MockUps and Acceptance Tests: https://docs.google.com/document/d/1ddH-umJuOChMWOEWQFiv3FO7ss_zn4W6oE6Sn09n6_0/edit?usp=sharing
