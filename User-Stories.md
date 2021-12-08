@@ -66,7 +66,7 @@ Marius, the game developer, selects and drags a shape that is on the board canva
 
 #### User Story 4.3: Delete a shape on the board canvas
 
-Marius, the game developer, selects a shape that is on the board canvas and deletes it using the Backspace or Delete key.
+Marius, the game developer, selects a shape that is on the board canvas and deletes it using the Delete key. On Mac, the keyboard only has a Backspace key so the user deletes a shape by pressing Fn + Backspace. 
 
 ### User Story 5: Marius, the game developer changes tile/shape properties
 
