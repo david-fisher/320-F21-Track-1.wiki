@@ -64,15 +64,7 @@ Marius, the game developer, selects a shape from the general shape library to ad
 
 Marius, the game developer, selects and drags a shape that is on the board canvas to another position on the canvas
 
-#### User Story 4.3: Resize a shape on the board canvas
-
-Marius, the game developer, selects a shape that is on the board canvas and drags one of its &quot;grab&quot; handles to make the shape smaller or larger.
-
-#### User Story 4.4: Rotate a shape on the board canvas
-
-Marius, the game developer, selects a shape that is on the board canvas and drags the rotation &quot;grab&quot; handle to rotate the shape around the shape&#39;s center point.
-
-#### User Story 4.5: Delete a shape on the board canvas
+#### User Story 4.3: Delete a shape on the board canvas
 
 Marius, the game developer, selects a shape that is on the board canvas and deletes it using the Backspace or Delete key.
 
