@@ -4,10 +4,8 @@ Project Manager: Siri Pidatala (ID: spidatala20)
 
 Team Leader: Kunj Dedhia (ID: kunjdedhia)
 
-Integration Liaison: Thomas King (ID: tomking)
+Integration Liaison: Thomas King (ID: tomking) and Simon Nathans (ID: imnnos)
 
-Secretary: Junhao Deng (ID: JunhaoDeng)
+Secretary: Junhao Deng (ID: JunhaoDeng) and Naman Ranawat (ID: naman159)
 
 Customer Liaison: Albert Zhao (ID: userazhao)
-
-Undefined: Naman Ranawat (ID: naman159) and Simon Nathans (ID: imnnos)
